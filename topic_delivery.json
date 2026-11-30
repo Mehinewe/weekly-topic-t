@@ -61,5 +61,14 @@
         "message_id": 6019
       }
     }
+  },
+  "schedule.csv:2026-11-30": {
+    "plan": "e969f8456ee5922eb498be44fbe3e85330c46b9890b5b66267607e0962e538f8",
+    "steps": {
+      "photo": {
+        "status": "sent",
+        "message_id": 6247
+      }
+    }
   }
 }
