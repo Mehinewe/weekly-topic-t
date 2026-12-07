@@ -70,5 +70,14 @@
         "message_id": 6247
       }
     }
+  },
+  "schedule.csv:2026-12-07": {
+    "plan": "b7b6206179aa40eb426b192020c3517279444e128ace080a184f3d013b2c95a8",
+    "steps": {
+      "photo": {
+        "status": "sent",
+        "message_id": 6416
+      }
+    }
   }
 }
