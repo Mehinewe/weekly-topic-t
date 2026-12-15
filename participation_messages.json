@@ -5,13 +5,13 @@
 
   "reminder_second": "⏰ Two days left this week\n\nYou're at {active_days}/{required_days} active days. One or two more days with a quick voice note or a short video and your weekly goal is complete. You've got this! 🌟",
 
-  "warning_strike1": "⚠️ Participation warning\n\nYou were active on fewer than {required_days} days this week ({active_days}/{required_days}). This is a warning.\n\n👉 Next week you must reach {required_days} active days (voice or video), or you'll be removed from the group. Hit the goal and the warning clears straight away.\n\nGoing to be away? Send /pause. Otherwise — see you in the chat! 🙌",
+  "warning_strike1": "💛 We missed you last week\n\nYou had {active_days}/{required_days} active days. It happens, life gets busy!\n\n👉 A new week is here: aim for {required_days} active days. One short voice note or video a day is enough.\n\nGoing to be away? Send /pause. Otherwise, see you in the chat! 🙌",
 
-  "strike_cleared": "✅ Warning cleared\n\nYou hit your weekly goal, so the participation warning is removed. Nice work — keep it going! 🎉",
+  "strike_cleared": "✅ You're back on track\n\nYou hit your weekly goal. Nice work, keep it going! 🎉",
 
   "removal_notice": "Hi 👋\n\nYou were below {required_days} active days for a second week in a row, right after your warning. Because this group is built around consistent English practice, your membership has been paused.\n\nYou're very welcome to rejoin in the future when you're ready to practise regularly. All the best with your English! 🌱",
 
-  "welcome": "Welcome, {name}! 👋\n\nThis group is for consistent English practice. One simple rule:\n\n🎯 Be active on at least {required_days} different days each week (Monday–Sunday). What counts each day: a voice message or a video message. Text messages don't count.\n\nSeveral messages on the same day still count as one day — it's about showing up regularly, not message count.\n\nMiss a week and you get a warning; a second miss before you've recovered means leaving the group. Full details: send /rules\n\nGoing to be away? Send /pause for an instant 1-week break — you get two per 90 days.\n\nYour first week is a free grace week. 💛\n\nTip: open a private chat with me and tap START so I can send you friendly reminders.",
+  "welcome": "Welcome, {name}! 👋\n\nThis group is for consistent English practice. One simple rule:\n\n🎯 Be active on at least {required_days} different days each week (Monday–Sunday). What counts each day: a voice message or a video message. Text messages don't count.\n\nSeveral messages on the same day still count as one day — it's about showing up regularly, not message count.\n\nMissed a week? No stress, just come back the next one. Full details: send /rules\n\nGoing to be away? Send /pause for an instant 1-week break — you get two per 90 days.\n\nYour first week is a free grace week. 💛\n\nTip: open a private chat with me and tap START so I can send you friendly reminders.",
 
   "pause_requested": "✅ Pause request received ({weeks} week(s)). It's been sent to the admins for approval — I'll message you once it's decided.",
 
@@ -27,5 +27,5 @@
 
   "mystatus_need_start": "🔒 I can't send you your status privately yet — open a private chat with me first: https://t.me/Merv_english_bot?start=go (or search \"Mervi\" and tap START), then send /mystatus again.",
 
-  "rules": "🎯 Weekly English practice rule\n\nBe active on at least {required_days} different days each week (Monday–Sunday). What counts as an active day:\n• a voice message\n• a video message (or video note)\n\nSeveral messages on the same day = one active day. It rewards speaking practice, not volume. Text messages, stickers, GIFs, emoji and reactions don't count — not even as replies.\n\nIf you miss a week: you get a warning. Reach your goal the very next week and the warning clears. Miss two weeks in a row → removed from the group (you can rejoin later).\n\nAway for a while? Send /pause for a 1-week break — it starts right away. You get two per 90 days, used at different times (up to 2 weeks total)."
+  "rules": "🎯 Weekly English practice rule\n\nBe active on at least {required_days} different days each week (Monday–Sunday). What counts as an active day:\n• a voice message\n• a video message (or video note)\n\nSeveral messages on the same day = one active day. It rewards speaking practice, not volume. Text messages, stickers, GIFs, emoji and reactions don't count — not even as replies.\n\nIf you miss a week: no stress, I'll send you a little encouragement and you start fresh the next week.\n\nAway for a while? Send /pause for a 1-week break — it starts right away. You get two per 90 days, used at different times (up to 2 weeks total)."
 }
