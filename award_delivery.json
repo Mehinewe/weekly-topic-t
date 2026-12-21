@@ -288,5 +288,13 @@
         "message_id": 6644
       }
     }
+  },
+  "2026-12-14": {
+    "plan": "fdec83113df262869c9f9ea07a8862fd7a515c44074e056888c9391b798f1c84",
+    "steps": {
+      "video_shark:badge": {
+        "status": "pending"
+      }
+    }
   }
 }
